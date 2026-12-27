@@ -24,5 +24,6 @@ class Solution {
         list.addAll(helper(root.left));
         list.addAll(helper(root.right));
         return list;
+
     }
 }

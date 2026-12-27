@@ -20,7 +20,6 @@ class Solution {
     public List<Integer> helper(TreeNode root){
         List<Integer> list=new ArrayList<>();
         if(root==null)return list;
-        
         list.addAll(helper(root.left));
         list.add(root.val);
         list.addAll(helper(root.right));

@@ -26,7 +26,9 @@ class Solution {
         temp.add(root.val);
         sum-=root.val;
         if(sum==0 && root.left==null && root.right==null)list.add(new ArrayList<>(temp));
+        if(root.left!=null)
         helper(temp,list,sum,root.left);
+        if(root.right!=null)
         helper(temp,list,sum,root.right);
         temp.remove(temp.size()-1);
 
